@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Product — Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #0a0a0a; color: #e5e5e5; }
+
+    /* Hero */
+    .hero { position: relative; height: 90vh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.3; }
+    .hero-content { position: relative; z-index: 1; max-width: 640px; padding: 24px; }
+    .hero h1 { font-size: 3rem; font-weight: 700; line-height: 1.1; margin-bottom: 16px; }
+    .hero p { font-size: 1.15rem; color: #a3a3a3; margin-bottom: 32px; }
+    .btn { display: inline-block; padding: 14px 32px; background: #22c55e; color: #000; font-weight: 600; text-decoration: none; border-radius: 8px; font-size: 1rem; }
+    .btn:hover { background: #16a34a; }
+
+    /* About */
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 960px; margin: 0 auto; padding: 80px 24px; align-items: center; }
+    .about img { width: 100%; border-radius: 12px; }
+    .about h2 { font-size: 2rem; margin-bottom: 16px; }
+    .about p { color: #a3a3a3; line-height: 1.7; }
+
+    /* Team */
+    .team { text-align: center; padding: 80px 24px; }
+    .team h2 { font-size: 2rem; margin-bottom: 48px; }
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; max-width: 640px; margin: 0 auto; }
+    .team-card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 12px; }
+    .team-card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .team-card p { color: #737373; font-size: 0.85rem; }
+
+    /* Testimonials */
+    .testimonials { padding: 80px 24px; max-width: 960px; margin: 0 auto; }
+    .testimonials h2 { font-size: 2rem; text-align: center; margin-bottom: 48px; }
+    .testimonial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .testimonial { background: #141414; border: 1px solid #262626; border-radius: 12px; padding: 32px; }
+    .testimonial p { color: #a3a3a3; font-style: italic; margin-bottom: 16px; line-height: 1.7; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-author img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+    .testimonial-author span { font-weight: 500; }
+
+    /* Footer */
+    footer { text-align: center; padding: 48px 24px; color: #525252; font-size: 0.85rem; border-top: 1px solid #1a1a1a; }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .about { grid-template-columns: 1fr; }
+      .testimonial-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <img src="./images/hero.jpg" alt="Hero background">
+    <div class="hero-content">
+      <h1>Build Something People Actually Want</h1>
+      <p>A clean, production-ready landing page template. Every image is a real Unsplash photo, not a placeholder.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <section class="about">
+    <img src="./images/about.jpg" alt="About us">
+    <div>
+      <h2>Why This Template?</h2>
+      <p>AI-built websites always ship with gray placeholder boxes where images should be. This template uses tteg to fill every image slot with a real Unsplash photo in one command. No API keys. No registration. Just run <code>tteg batch manifest.json</code> and every photo is real.</p>
+    </div>
+  </section>
+
+  <section class="team">
+    <h2>Meet the Team</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="./images/founder.jpg" alt="Founder">
+        <h3>Jane Doe</h3>
+        <p>Founder & CEO</p>
+      </div>
+      <div class="team-card">
+        <img src="./images/team.jpg" alt="Team lead">
+        <h3>John Smith</h3>
+        <p>Head of Engineering</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>"Finally, a template where the images aren't gray boxes. The batch fill command is magic."</p>
+        <div class="testimonial-author">
+          <img src="./images/testimonial-1.jpg" alt="Customer">
+          <span>Alex Rivera</span>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p>"I used to spend 20 minutes hunting for stock photos after every AI build. Now it takes one command."</p>
+        <div class="testimonial-author">
+          <img src="./images/testimonial-2.jpg" alt="Customer">
+          <span>Sam Chen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built with <a href="https://github.com/kiluazen/tteg" style="color:#60a5fa">tteg</a> — real Unsplash photos, no API key.</p>
+  </footer>
+
+</body>
+</html>

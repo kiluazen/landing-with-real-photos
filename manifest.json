@@ -1,0 +1,10 @@
+{
+  "images": [
+    {"query": "modern startup office workspace", "path": "./images/hero.jpg", "orientation": "landscape"},
+    {"query": "professional team collaboration", "path": "./images/team.jpg", "orientation": "landscape"},
+    {"query": "person working on laptop coffee shop", "path": "./images/about.jpg"},
+    {"query": "professional headshot founder", "path": "./images/founder.jpg"},
+    {"query": "customer testimonial portrait", "path": "./images/testimonial-1.jpg"},
+    {"query": "happy customer portrait", "path": "./images/testimonial-2.jpg"}
+  ]
+}
